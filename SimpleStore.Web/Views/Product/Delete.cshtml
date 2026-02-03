@@ -1,0 +1,16 @@
+@model Product 
+
+<h2>Delete Product</h2>
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <hr />
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Price:</strong> @Model.Price</p>
+    <p><strong>Quantity:</strong> @Model.Quantity</p>
+
+    @using (Html.BeginForm()) {
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> 
+        </div>
+    }
+</div>

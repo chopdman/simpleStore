@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SimpleStore.BLL/SimpleStore.BLL.csproj" />
+  <Project Path="SimpleStore.DAL/SimpleStore.DAL.csproj" />
+  <Project Path="SimpleStore.Models/SimpleStore.Models.csproj" />
+  <Project Path="SimpleStore.Web/SimpleStore.Web.csproj" />
+</Solution>

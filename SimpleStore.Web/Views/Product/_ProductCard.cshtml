@@ -1,0 +1,13 @@
+<div class="card m-2 p-2 shadow-sm" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <h6 class="card-subtitle mb-2">@Model.Category</h6>
+        <p class="card-text">
+            <strong>Price:</strong> ₹@Model.Price<br />
+            <strong>Quantity:</strong> @Model.Quantity
+        </p>
+        <a asp-controller="Product" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-primary btn-sm">Edit Product</a>
+          <a asp-controller="Product" asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-outline-primary btn-sm  btn-outline-danger">Delete Product</a>
+        
+    </div>
+</div>
